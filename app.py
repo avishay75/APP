@@ -1,2 +1,2 @@
-for i in range(2,5,50):
+for i in range(5):
    print(f"i={i}")
